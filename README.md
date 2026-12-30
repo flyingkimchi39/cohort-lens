@@ -1,8 +1,10 @@
-# Cohort Lens | Who does the model miss?
+# Cohort Lens 4.0 | Who does the model miss?
 
-[Live experiment](https://timothykim.network/cohort.html#ai) · [Survey audit](https://timothykim.network/cohort.html#audit) · [Experiment log](results.txt)
+[Guided tour](https://timothykim.network/cohort.html#ai) · [Expert mode](https://timothykim.network/cohort.html#expert) · [Survey audit](https://timothykim.network/cohort.html#audit) · [Experiment log](results.txt)
 
-Open index.html offline. Select Medical AI lab, Random forest and median fill. Change the training ages and inspect the two-cutoff comparison. The Survey audit tab is a separate example of comparing retained IDs rather than just sample counts. All examples are simulated. No patient or original survey data are needed.
+Open index.html offline or start the guided tour. Each person represents one of 86 older adults who returned to hospital in the simulation. A red cross marks a missed alert. First remove older adults from training. Then lower the threshold and compare false alarms. The final button carries those settings into expert mode.
+
+Expert mode lets you change models, training ages, imputation and thresholds, inspect individual predictions and export results. The survey audit compares retained IDs in synthetic CSV files. The simulation and survey are separate. No patient or original survey records are included.
 
 ## A question you can falsify
 

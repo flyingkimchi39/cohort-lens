@@ -6,6 +6,13 @@ const ctx={document,location:{search:'?lang=ko',hash:''},assert,console,history:
 document.getElementById('ml-engine').textContent=code[2]
 vm.runInNewContext(code.join('\n')+`
 const fire=k=>el.lab.onclick({target:{dataset:{lab:k}}})
+assert.equal((el.lab.innerHTML.match(/class="miss"/g)||[]).length,12)
+assert.equal((el.lab.innerHTML.match(/class="hit"/g)||[]).length,74)
+fire('advance');assert.equal((el.lab.innerHTML.match(/class="miss"/g)||[]).length,26)
+fire('advance');assert(el.lab.innerHTML.includes('94 false alarms'))
+fire('previous');fire('restart');fire('advance');fire('advance');fire('inspect')
+assert(el.lab.innerHTML.includes('1 <span>'))
+fire('guide');fire('restart');fire('ml');fire('resetML')
 assert(el.lab.innerHTML.includes('Who does the model miss?')); assert(!ko)
 assert.equal(ML.metrics([{y:0,p:.4},{y:1,p:.4}],.3).auc,.5)
 assert.equal(ML.metrics([{y:1,p:.8},{y:0,p:.2}],.5).auc,1)
