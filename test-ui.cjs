@@ -6,12 +6,16 @@ const ctx={document,location:{search:'?lang=ko',hash:''},assert,console,history:
 document.getElementById('ml-engine').textContent=code[2]
 vm.runInNewContext(code.join('\n')+`
 const fire=k=>el.lab.onclick({target:{dataset:{lab:k}}})
-assert.equal((el.lab.innerHTML.match(/class="miss"/g)||[]).length,12)
-assert.equal((el.lab.innerHTML.match(/class="hit"/g)||[]).length,74)
-fire('advance');assert.equal((el.lab.innerHTML.match(/class="miss"/g)||[]).length,26)
-fire('advance');assert(el.lab.innerHTML.includes('94 false alarms'))
-fire('previous');fire('restart');fire('advance');fire('advance');fire('inspect')
-assert(el.lab.innerHTML.includes('1 <span>'))
+
+function check(fn,fp){
+ const count=name=>el.lab.innerHTML.split('class="'+name+'"').length-1
+ assert.equal(count('miss'),fn);assert.equal(count('falseAlert'),fp)
+ assert.equal(count('safe'),185-fn-fp)
+ fire('inspect');assert(el.lab.innerHTML.includes(fn+' <span>'));fire('guide')
+}
+check(12,55);fire('young');check(26,44);fire('low');check(1,94)
+fire('all');check(5,72);fire('normal');check(12,55)
+fire('low');fire('young');check(1,94);fire('restart');check(12,55)
 fire('guide');fire('restart');fire('ml');fire('resetML')
 assert(el.lab.innerHTML.includes('Who does the model miss?')); assert(!ko)
 assert.equal(ML.metrics([{y:0,p:.4},{y:1,p:.4}],.3).auc,.5)

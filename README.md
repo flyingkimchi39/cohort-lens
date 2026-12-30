@@ -1,8 +1,8 @@
-# Cohort Lens 4.0 | Who does the model miss?
+# Cohort Lens 4.1 | Who does the model miss?
 
-[Guided tour](https://timothykim.network/cohort.html#ai) · [Expert mode](https://timothykim.network/cohort.html#expert) · [Survey audit](https://timothykim.network/cohort.html#audit) · [Experiment log](results.txt)
+[Interactive comparison](https://timothykim.network/cohort.html#ai) · [Expert mode](https://timothykim.network/cohort.html#expert) · [Survey audit](https://timothykim.network/cohort.html#audit) · [Experiment log](results.txt)
 
-Open index.html offline or start the guided tour. Each person represents one of 86 older adults who returned to hospital in the simulation. A red cross marks a missed alert. First remove older adults from training. Then lower the threshold and compare false alarms. The final button carries those settings into expert mode.
+Open index.html offline or try the live comparison. Switch between all ages and under 65, then adjust the alert rule. Red dots count missed events among 86 simulated readmissions. Orange dots count false alarms among 99 non-events. Positions are grouped by outcome. Each difference is measured against training on all ages at 30%. Choose “Inspect these settings” to carry your choices into expert mode.
 
 Expert mode lets you change models, training ages, imputation and thresholds, inspect individual predictions and export results. The survey audit compares retained IDs in synthetic CSV files. The simulation and survey are separate. No patient or original survey records are included.
 

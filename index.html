@@ -11,26 +11,19 @@ button,select,summary,.cta{cursor:pointer;line-height:1.4;font-family:inherit;fo
 .guide{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.guide p{margin:0}.guide .text{text-align:left}.panel .guide button{font-size:15px}
 @media(max-width:700px){.guide{grid-template-columns:1fr;gap:12px}}
 .origin{background:#fff;border-left:3px solid var(--navy);padding:13px 18px;display:grid;grid-template-columns:1.3fr 1fr;gap:20px;margin-bottom:8px;font-size:14px}.origin p{margin:3px 0}.origin a{font-size:13px;text-decoration:underline;text-underline-offset:3px}.origin small{font-size:11px}@media(max-width:680px){.origin{grid-template-columns:1fr;gap:10px;padding:12px}header nav{justify-content:space-between}header nav .actions{gap:9px}}@media(max-width:390px){header nav .actions{width:100%;justify-content:space-between}}[hidden]{display:none!important}#modes{display:flex;gap:6px;margin-top:20px;padding:4px;width:fit-content;background:#e3eaf5;border-radius:10px}#modes button{border:none;background:none}#modes button[aria-pressed=true]{background:white;box-shadow:0 2px 4px #10285720}#lab{padding-top:22px}.labintro h1{margin-bottom:0}.labwarn{color:#754433;font-size:13px;padding:8px 12px;background:#fff6ec;border-left:3px solid #ba6938}.labresult{color:white;background:linear-gradient(135deg,#011f5b,#153c79);border-radius:12px;padding:25px;align-content:center}.labresult p,.labresult .muted{color:#dce8ff}.labn{font:600 54px/1.3 "Segoe UI",sans-serif;letter-spacing:-.045em;margin-top:15px}.labn span{color:#bfd2f4;font-size:32px}.picker{display:flex;gap:6px;flex-wrap:wrap}.picker button{border-color:#6984b6;color:white;background:transparent;font-size:13px;padding:8px 11px}.picker button[aria-pressed=true]{background:white;color:#011f5b}.labscale{height:10px;background:#56709e;margin:16px 0;border-radius:3px;overflow:hidden}.labscale i{display:block;background:#ff9a93;height:100%}.hint{font-size:13px;color:var(--mut);display:block;font-weight:400}.roc{display:block;width:100%;max-height:235px;margin:auto}.key{color:#354e74;font-size:13px;margin:14px 0 0;text-align:center}.phi{display:grid;grid-template-columns:1.2fr 1fr 80px;font-size:14px;gap:8px;align-items:center;padding:7px 0}.phi div{height:18px;position:relative;background:linear-gradient(to right,#eef2f9 49.5%,#607da4 49.5% 50.5%,#eef2f9 50.5%)}.phi i{position:absolute;top:3px;height:12px}.phi b{text-align:right}#lab th,#lab td{white-space:nowrap}#lab td:first-child{white-space:normal;min-width:90px}#lab .scroll{margin:12px 0}#lab .actions{padding-top:12px}#lab button[aria-pressed=true]:not(.picker button){background:#011f5b;color:white}#lab>p{max-width:860px}#lab .panel{container-type:inline-size}@media(max-width:550px){.labresult{padding:16px}.labn{font-size:44px}#lab .picker button{font-size:12px}#lab .panel{padding:14px}.labintro button{font-size:12px;padding:6px 9px}#modes button{font-size:13px}#lab .scroll{border-right:1px solid #e2e9f3}.phi{grid-template-columns:1.3fr 1fr 72px;font-size:12px}}
-body{background:#f5f7fb}#modes{max-width:100%;margin:22px auto;gap:2px}#modes button{padding:10px 18px}#modes button[aria-pressed=true]{color:white;background:#011f5b}
-.walk{display:grid;grid-template-columns: .95fr 1.05fr;gap:30px 5%;align-items:center;margin:34px auto 0;width:min(1080px,100%);color:#011f5b}
-.story{padding:8px 0}.eyebrow{color:#920b22;font:700 12px Arial;letter-spacing:1.7px}.track{width:135px;height:4px;background:#dce3ef;margin:14px 0 24px}.track i{display:block;height:100%;background:#990000}
-.walk h1{font:normal clamp(38px,4.1vw,60px)/1.05 Georgia,serif;letter-spacing:-.04em;color:#011f5b;margin:0;outline:none;text-wrap:balance}
-:lang(ko) .walk h1{font:bold clamp(32px,3.3vw,45px)/1.32 "Malgun Gothic",sans-serif}
-.walk p{font-size:18px;line-height:1.6;margin:20px 0 25px;color:#354969}.walkact,.leg,.ctop,.lesson{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.walk button.go{background:#011f5b;color:white;font-size:16px;padding:15px 20px;border:none;border-radius:9px}.walk button.go:hover{background:#173f88}
-.chart,.recap{background:white;padding:28px 34px;border:1px solid #dce3ec;border-radius:20px;box-shadow:0 9px 32px #102c5609}.ctop{justify-content:space-between;gap:4px}.ctop span{font-size:13px;background:#eef3fb;border-radius:20px;padding:5px 11px}
-.count{font-size:21px;color:#891128;margin:15px 0 18px}.count strong{font:600 56px/1 Georgia;margin-right:5px}
-.crowd{display:grid;grid-template-columns:repeat(15,1fr);gap:8px 4px}.crowd svg{height:31px;width:100%;fill:#3569a4}.crowd .miss{fill:#b0102d;animation:pop .35s ease-out}
-@keyframes pop{from{transform:scale(.8)}to{transform:scale(1)}}@media(prefers-reduced-motion:reduce){.crowd .miss{animation:none}}
-.leg{color:#28598f;font-weight:bold;margin-top:19px;gap:22px}.leg span:first-child{color:#ad0e2b}.cap,.fine,.recap p{color:#52617a;font-size:14px;margin:6px 0 0}
-.lesson{grid-column:1/-1;background:#e8eff9;padding:18px 22px;border-radius:12px}.lesson span{flex:1;min-width:190px}.lesson button{background:transparent;border:none}.fine{text-align:center;margin:22px 0}
-.recap{max-width:1080px;margin:20px auto}.recrow{display:grid;grid-template-columns:1fr .85fr 1fr;padding:10px 0;border-top:1px solid #dbe2eb}
-@media(max-width:800px){.walk{grid-template-columns:1fr;gap:16px;margin:15px auto;width:min(540px,100%)}.chart,.recap{padding:17px}.walk h1{font-size:35px}.walk p{font-size:16px;margin:12px 0}.track{margin:8px 0 16px}.story{padding:0}.walkact{gap:6px}.walk button.go{padding:13px;font-size:14px}.crowd svg{height:24px}.crowd{gap:5px 1px}.count strong{font-size:40px}.count{font-size:18px;margin:8px 0 12px}.leg{margin-top:12px}.lesson{gap:6px;padding:14px}.recrow{font-size:13px;gap:5px}#modes{margin:14px auto}#modes button{padding:9px 10px;font-size:13px}header .brand{font-size:21px;gap:6px}header .brand svg{width:22px}header nav.wrap{padding:10px 0;gap:6px}header .actions{width:auto;gap:8px}header #back{display:none}header #lang{padding:6px 8px}.chart .ctop{font-size:14px}}
-@media(max-width:400px){#modes button{padding:9px 6px;font-size:12px}.walk h1{font-size:31px}.walkact button{padding:8px}.lesson span{flex-basis:100%}}
-#lab:has(.walk){padding-top:0}#lab>.fine{margin:22px auto}.walk{margin-top:20px}
-@media(max-width:800px){.walk{margin-top:8px}.story,.chart{min-width:0}}
+#lab:has(.sim){padding:0}#modes{margin:20px auto;max-width:100%}#modes button[aria-pressed=true]{color:white;background:var(--navy)}
+.sim{max-width:1080px;margin:0 auto;color:#011f5b}.lead4{text-align:center;padding:8px 0 28px}.lead4 small{font:700 11px Arial;color:#990000;letter-spacing:2px}.sim h1{font:normal clamp(35px,4vw,55px)/1.1 Georgia;letter-spacing:-.035em;margin:10px auto;color:var(--navy);text-wrap:balance}.sim p{color:#475d78;margin:0;line-height:1.45}.lead4 p{font-size:17px;max-width:675px;margin:auto}.sim:lang(ko) h1{font:700 clamp(29px,3.6vw,43px)/1.25 'Malgun Gothic',sans-serif}
+.bench,.results4{display:grid;gap:18px;grid-template-columns:1fr 2fr}.results4{grid-template-columns:repeat(2,minmax(0,1fr))}.sim h2,.sim h3{margin:0;color:inherit;line-height:1.35;font-size:20px}.sim h3{font-size:16px;margin:24px 0 10px}.set4,.out{border-radius:18px;background:white;padding:24px;border:1px solid #dee4f0;box-shadow:0 5px 18px #142d5606}.set4{background:#011f5b;color:white;border:none}.set4 p{font-size:14px;color:#d1e1fd;margin:9px 0}.bar4,.bottom4,.score{display:flex;align-items:center;justify-content:space-between;gap:8px}.bar4 button{border:none;color:#eef5ff;background:none;padding:6px}
+.choices{display:flex;gap:4px;border-radius:10px;background:#183975;padding:4px}.choices button{flex:1;border:0;background:transparent;color:white;padding:11px 4px;font-size:14px}#lab .choices button[aria-pressed=true]{background:white;color:#011f5b}.choices button:hover{background:#35578a}.sim button:focus-visible{outline:3px solid #66bfff;outline-offset:2px}
+.score{justify-content:flex-start;flex-wrap:wrap;color:#586a84;margin:8px 0 15px}.score strong{font:600 48px/1.1 Georgia;color:#a60d2c}.falseAlertBox strong{color:#a74506}.score b{margin-left:auto;font-size:12px;background:#eff3fa;color:#243c64;border-radius:20px;padding:5px 9px}
+.units{display:grid;grid-template-columns:repeat(17,1fr);gap:5px;margin-bottom:14px}.units i{aspect-ratio:1;border-radius:50%;background:#dde5f0}.units .miss{background:#b01333}.units .falseAlert{background:#d16416}.out p,.bottom4 p{font-size:14px}.insight{grid-column:1/-1;background:#e4edfc;padding:16px 20px;border-radius:13px;font-size:16px;align-self:stretch}.insight b{display:block;color:#011f5b;margin-bottom:3px}.bottom4{margin:22px auto;gap:28px}.bottom4 p{margin-top:4px}.inspect4{flex-shrink:0;color:white;background:var(--navy);border:none;padding:14px 20px}.inspect4:hover{background:#23508d}.explain4{margin:10px auto}.explain4 p{padding:12px}
+@media(max-width:960px){.bench{grid-template-columns:1fr}.set4{display:grid;grid-template-columns:1fr 1fr;gap:4px 20px;padding:16px}.bar4{grid-column:1/-1}.set4 h3{grid-row:2;margin:5px 0}.choices{grid-row:3}.set4 p{margin:2px 0}.out{padding:16px}.units{gap:4px}.bottom4{align-items:start}}
+@media(max-width:620px){header nav.wrap{padding:10px 0;gap:4px}header .brand{font-size:21px;gap:5px}header .brand svg{width:21px}header #back{display:none}header nav.wrap .actions{width:auto;gap:8px}header #lang{padding:7px}#modes{margin:10px auto}#modes button{padding:9px;font-size:13px}.lead4{padding:4px 0 15px}.lead4 small{display:none}.sim h1{font-size:31px;margin:6px auto}.lead4 p{font-size:14px}.set4{display:block;padding:12px 15px}.set4 h3{font-size:14px}.set4 p{font-size:12px;margin:4px 0 7px}.sim h2{font-size:16px}.bar4 button{padding:2px}.choices button{padding:8px 2px;font-size:13px}.bench,.results4{gap:10px}.out{padding:13px 10px}.score strong{font-size:34px}.score{gap:5px;margin:5px 0 9px;font-size:14px}.score b{margin:0;width:100%;font-size:11px;padding:3px 6px}.units{grid-template-columns:repeat(11,1fr);gap:3px;margin-bottom:8px}.out p{font-size:12px}.insight{padding:12px;font-size:14px}.bottom4{flex-direction:column;gap:12px;margin:14px 0}.inspect4{width:100%}}
+#lab .sim .choices button[aria-pressed=true]{background:white;color:#011f5b;box-shadow:0 1px 4px #0002}
+.score strong{font:700 46px/1.1 "Segoe UI",Arial,sans-serif;letter-spacing:-.04em}
+@media(max-width:620px){.score strong{font-size:34px}}
 </style></head><body>
-<header><nav class="wrap"><div class="brand"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="13" cy="13" r="10" stroke="white" stroke-width="2.5"/><path stroke="white" stroke-width="3" d="M20 20L30 30M8 16v-5m5 5V7m5 9v-3"/></svg>Cohort Lens<span>4.0</span></div><div class="actions"><a id="back" href="https://timothykim.network/penn.html">← Timothy Kim</a><a href="https://github.com/flyingkimchi39/cohort-lens" target="_blank" rel="noopener noreferrer" aria-label="Cohort Lens source code">GitHub ↗</a><button id="lang">한국어</button></div></nav></header>
+<header><nav class="wrap"><div class="brand"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="13" cy="13" r="10" stroke="white" stroke-width="2.5"/><path stroke="white" stroke-width="3" d="M20 20L30 30M8 16v-5m5 5V7m5 9v-3"/></svg>Cohort Lens<span>4.1</span></div><div class="actions"><a id="back" href="https://timothykim.network/penn.html">← Timothy Kim</a><a href="https://github.com/flyingkimchi39/cohort-lens" target="_blank" rel="noopener noreferrer" aria-label="Cohort Lens source code">GitHub ↗</a><button id="lang">한국어</button></div></nav></header>
 <main><div id="modes"></div><div id="lab"></div><div id="study" hidden><div id="hero"></div><div class="tabs" id="tabs"></div><p id="error" role="alert"></p><div id="metrics" aria-live="polite"></div><div id="view"></div><input hidden type="file" id="pick" accept=".csv"></div></main>
 <footer class="flex"><span>Timothy Hyunkyu Kim · Independent research portfolio</span><span>Python + JavaScript · Implemented with OpenAI Codex</span></footer><div class="print" id="print"></div>
 <script id="engine">// Cohort Lens 2 | standalone audit engine
@@ -381,29 +374,37 @@ return {run,metrics,groups,explain,train,test,auditSplit,median}
  const ex=L.explain(cur.models[which],cur.scores[which][patient].x,cur.ref);
  return {scenarios,cur,idx,sel,g,m,old,senior,ex}
  }
-let guided=!['#audit','#expert'].includes(location.hash), step=0, low=false;
+let guided=!['#audit','#expert'].includes(location.hash),young=false,low=false;
  function tour(){
-  const cut=low?.2:.3;
-  const pair=[false,true].map(ex=>{
-   const rows=get(false,ex).scores[1].filter(r=>r.age>=65);
-   return {people:rows.filter(r=>r.y),...L.metrics(rows,cut)}
-  });
-  const [a,b]=pair, current=step?b:a, total=current.people.length;
-  const titles=[t('Can AI spot who will return to hospital?','AI는 누가 다시 입원할지 알아챌까요?'),t('What if AI learns only from younger patients?','65세 미만만 보고 배운 AI는 어떨까요?'),t('What if we make it easier to trigger an alert?','경보를 더 쉽게 울리면 어떨까요?')];
-  const lines=[
-   t('These 86 fictional patients are 65 or older. All returned to hospital within 30 days. An AI trained on all ages missed 12 of them.','가상의 65세 이상 환자 86명은 모두 퇴원 후 30일 안에 다시 입원했어요. 모든 연령을 보고 배운 AI는 그중 12명을 미리 알아채지 못했어요.'),
-   t('We tested the same 86 people. With older adults left out of training, the AI missed 26 instead of 12. That’s 14 more people without a warning.','같은 86명으로 다시 확인했어요. 학습할 때 65세 이상을 빼자 놓친 사람이 12명에서 26명으로 늘었어요. 14명이 더 경보를 받지 못한 셈이에요.'),
-   t('For the younger-only model, we lowered the alert threshold from 30% to 20%. Misses fell from 26 to 1. But false alarms rose from 44 to 94 among the 99 who did not return.','65세 미만만 보고 배운 AI의 경보 기준을 30%에서 20%로 낮췄어요. 놓친 사람은 26명에서 1명으로 줄었지만, 재입원하지 않은 99명 중 오경보를 받은 사람은 44명에서 94명으로 늘었어요.')];
-  const labels=[t('Train without ages 65+','65세 이상을 빼고 학습하기'),t('Lower the alert threshold','경보 기준 낮춰 보기'),t('Explore in expert mode','전문가 모드로 살펴보기')];
-  const draw=current.people.map(r=>'<svg viewBox="0 0 18 28" class="'+(r.p<cut?'miss':'hit')+'"><circle cx="9" cy="4" r="3.7"/><path d="M2 18v-6q0-3 4-3h6q4 0 4 3v6h-3v9h-3V18H8v9H5v-9Z"/>'+(r.p<cut?'<path d="M7 11l4 4m0-4-4 4" stroke="white" stroke-width="1.6"/>':'')+'</svg>').join('');
-  const chart='<section class="chart"><div class="ctop"><b>'+ (step?t('Trained on ages under 65','65세 미만으로 학습'):t('Trained on all ages','전체 연령으로 학습'))+'</b><span>'+t('Alert at ','경보 기준 ')+(low?'20%':'30%')+'</span></div><div class="count"><strong>'+current.fn+'</strong> '+t('of 86 missed','명 놓침 / 전체 86명')+'</div><div class="crowd" aria-hidden="true">'+draw+'</div><div class="leg"><span>× '+t('Missed','놓침')+' '+current.fn+'</span><span>● '+t('Flagged','발견')+' '+current.tp+'</span></div><div class="cap">'+t('Each figure is one person who returned to hospital.','그림 하나는 다시 입원한 한 명을 뜻해요.')+'</div></section>';
-  const summary=step===0?t('Next, keep the same patients and change who the AI learns from.','이제 평가할 환자는 그대로 두고, AI가 학습할 대상을 바꿔 보세요.'):step===1?t('The training group also shrank from 2,400 to 1,619. This comparison alone cannot tell us why the result changed.','학습 인원도 2,400명에서 1,619명으로 줄었어요. 이 결과만으로 원인을 단정할 수는 없어요.'):t('Fewer misses can mean more false alarms. Both count when choosing an alert threshold.','더 많은 환자를 찾아내는 대신 오경보도 늘 수 있어요. 두 결과를 함께 봐야 해요.');
-  lab.innerHTML='<div class="walk"><section class="story"><div class="eyebrow">'+t('GUIDED EXPERIMENT','따라 하는 실험')+' &nbsp; / &nbsp; 0'+(step+1)+' of 03</div><div class="track" aria-hidden="true"><i style="width:'+((step+1)*100/3)+'%"></i></div><h1 tabindex="-1" id="question">'+titles[step]+'</h1><p>'+lines[step]+'</p><div class="walkact"><button class="go" data-lab="'+(step===2?'inspect':'advance')+'">'+labels[step]+' &nbsp; →</button>'+(step?'<button data-lab="previous">← '+t('Back','이전')+'</button>':'')+'</div></section>'+chart+'<aside class="lesson"><b>'+t(step?'What to notice':'Try it','한눈에 보기')+'</b><span>'+summary+'</span>'+(step?'<button data-lab="restart">↺ '+t('Start over','처음부터')+'</button>':'')+'</aside></div>'+
-  (step?'<section class="recap"><h2>'+t('Compare the results','결과 비교')+'</h2>'+[a,b].map((m,i)=>'<div class="recrow"><b>'+ (i?t('Under 65 only','65세 미만 학습'):t('All ages','전체 연령 학습'))+'</b><span>'+m.fn+t(' missed','명 놓침')+'</span><span>'+m.fp+t(' false alarms','명 오경보')+'</span></div>').join('')+'<p>'+t('Same 185 older adults at a ','동일한 고령자 185명 · 경보 기준 ')+(low?'20%':'30%')+t(' threshold. 86 returned and 99 did not.',' · 재입원 86명, 미입원 99명')+'</p></section>':'')+
-  '<p class="fine">'+t('Educational simulation · 3,000 fictional records · Random forest · No clinical use','교육용 모의실험 · 가상 기록 3,000건 · 랜덤 포레스트 · 실제 진료에 사용 금지')+'</p>';
+  const cutoff=low?.2:.3;
+  const measure=(exclude,c)=>L.metrics(get(false,exclude).scores[1].filter(r=>r.age>=65),c);
+  const current=measure(young,cutoff),base=measure(false,.3);
+  const choice=(id,label,on)=>'<button id="try-'+id+'" data-lab="'+id+'" aria-pressed="'+on+'">'+label+'</button>';
+  const pair=(title,a,b)=>'<div class="choices" role="group" aria-label="'+title+'">'+a+b+'</div>';
+  const counter=(label,info,n,total,old,kind)=>{
+   const delta=n-old;
+   const dots=Array.from({length:total},(_,i)=>'<i class="'+(i<n?kind:'safe')+'"></i>').join('');
+   return '<section class="out '+kind+'Box"><h2>'+label+'</h2><div class="score"><strong>'+n+'</strong><span>/ '+total+'</span><b>'+ (delta?t(signed(delta)+' vs. start','처음보다 '+Math.abs(delta)+(delta>0?'명 증가':'명 감소')):t('Starting count','처음과 같음'))+'</b></div><div class="units" aria-hidden="true">'+dots+'</div><p>'+info+'</p></section>'
+  };
+  const summary=!young&&!low?t('Try “Under 65 only” to see what happens to the same 185 people.','‘65세 미만만’을 눌러 같은 185명의 결과가 어떻게 바뀌는지 보세요.'):
+  (young&&!low?t('The AI missed 14 more people, even though it sent 11 fewer false alarms. Try “More alerts” to catch more returns.','오경보는 11건 줄었지만 14명을 더 놓쳤어요. ‘더 자주’를 눌러 놓친 사람이 줄어드는지 보세요.'):
+  young?t('Only 1 return went undetected, but 94 of 99 people who stayed out also got an alert. Try “All ages” to compare.','놓친 사람은 1명뿐이지만 재입원하지 않은 99명 중 94명도 경보를 받았어요. ‘모든 연령’을 눌러 비교하세요.'):
+  t('Compared with the starting settings, 7 more returns were detected at the cost of 17 more false alarms.','처음보다 재입원 환자를 7명 더 발견했지만 오경보도 17건 늘었어요.'));
+  lab.innerHTML='<div class="sim"><div class="lead4"><small>'+t('INTERACTIVE SIMULATION','가상 환자 실험')+'</small><h1>'+t('Who does the AI miss?','AI는 누구를 놓칠까요?')+'</h1><p>'+t('An AI tries to predict who will return to hospital within 30 days. Test it on 185 fictional patients aged 65 and older.','AI가 퇴원 후 30일 안에 다시 입원할 사람을 미리 찾아요. 65세 이상 가상 환자 185명으로 시험해 보세요.')+'</p></div>'+
+  '<div class="bench"><section class="set4"><div class="bar4"><h2>'+t('Change the AI','조건 바꾸기')+'</h2><button id="try-restart" data-lab="restart">↺ '+t('Reset','초기화')+'</button></div>'+
+  '<h3>'+t('1. Who should the AI learn from?','1. 누구의 기록으로 학습할까요?')+'</h3>'+pair(t('Training ages','학습 연령'),choice('all',t('All ages','모든 연령'),!young),choice('young',t('Under 65 only','65세 미만만'),young))+
+  '<p>'+ (young?t('1,619 training records. The test still includes older adults.','1,619명으로 학습해요. 평가 대상은 여전히 고령자예요.'):t('2,400 training records, including older adults.','고령자를 포함한 2,400명으로 학습해요.'))+'</p>'+
+  '<h3>'+t('2. How often should it warn us?','2. 얼마나 자주 경보를 보낼까요?')+'</h3>'+pair(t('Alert rule','경보 기준'),choice('normal',t('Default','기본'),!low),choice('low',t('More alerts','더 자주'),low))+
+  '<p>'+t('Send an alert when the score reaches ','예측 점수가 ')+(low?'20%':'30%')+t(' or higher.',' 이상이면 경보를 보내요.')+'</p></section>'+
+  '<div class="results4" aria-live="polite" aria-atomic="true">'+
+  counter(t('Missed returns','놓친 재입원'),t('86 people returned. Red dots show who got no warning.','재입원한 86명 중 경보를 받지 못한 사람은 빨간색이에요.'),current.fn,current.fn+current.tp,base.fn,'miss')+
+  counter(t('False alarms','오경보'),t('99 people stayed out of hospital. Orange dots show who got an unnecessary warning.','재입원하지 않은 99명 중 경보를 받은 사람은 주황색이에요.'),current.fp,current.fp+current.tn,base.fp,'falseAlert')+
+  '<div class="insight"><b>'+t('What to try','이렇게 해보세요')+'</b> '+summary+'</div></div></div>'+
+  '<div class="bottom4"><div><strong>'+t('One dot = one fictional patient','점 하나는 가상 환자 한 명')+'</strong><p>'+t('Counts are compared with all ages at 30%. Training size changes too, so age alone may not explain the difference.','모든 연령으로 학습한 30% 기준과 비교해요. 학습 인원도 달라지므로 연령만으로 차이를 설명할 수 없어요.')+'</p></div><button class="inspect4" data-lab="inspect">'+t('Inspect these settings →','이 조건으로 전문가 모드 열기 →')+'</button></div>'+
+  '<details class="explain4"><summary>'+t('How does this work?','어떻게 작동하나요?')+'</summary><p>'+t('A random forest learns from simulated hospital visits. Each choice is scored against the same people. Lowering the cutoff lets more alerts through. Dots are grouped by outcome, so positions do not track individuals. The starting setting is an example, not a clinical standard. For education only.','랜덤 포레스트가 가상의 진료 기록에서 패턴을 배워요. 같은 사람들을 대상으로 결과를 비교해요. 기준을 낮추면 더 많은 경보가 울립니다. 점은 결과별로 모아서 표시하므로 같은 위치가 같은 사람을 뜻하지 않아요. 기본값은 교육용 예시이며 진료에 사용할 수 없어요.')+'</p></details></div>';
  }
  function display(){
- switcher.innerHTML=button('guide',t('Guided tour','따라 하기'),guided)+button('ml',t('Expert mode','전문가 모드'),!guided&&mode)+button('audit',t('Survey audit','설문 검증'),!guided&&!mode);
+ switcher.innerHTML=button('guide',t('Try it','체험하기'),guided)+button('ml',t('Expert mode','전문가 모드'),!guided&&mode)+button('audit',t('Survey audit','설문 검증'),!guided&&!mode);
  lab.hidden=!guided&&!mode;sections.hidden=guided||mode;
  if(guided)return tour();
  if(!mode)return;
@@ -452,11 +453,15 @@ tradeRows=[.2,.3].flatMap(c=>[false,true].map(e=>{
  function action(e){
  const k=e.target.dataset.lab;if(!k)return;
 
- if(['advance','previous','restart'].includes(k)){
- step=k==='restart'?0:Math.min(2,Math.max(0,step+(k==='advance'?1:-1)));low=step===2;display();window.scrollTo(0,0);$('question').focus({preventScroll:true});return
+
+ if(['young','all','normal','low','restart'].includes(k)){
+ if(k==='restart')young=low=false;
+ if(k==='young'||k==='all')young=k==='young';
+ if(k==='normal'||k==='low')low=k==='low';
+ display();$('try-'+k).focus({preventScroll:true});return
  }
  if(['audit','ml','guide','inspect'].includes(k)){
- if(k==='inspect'){drop=false;exclude=true;threshold=.2;which=1;patient=0;challenge=false}
+ if(k==='inspect'){drop=false;exclude=young;threshold=low?.2:.3;which=1;patient=0;challenge=false}
  guided=k==='guide';mode=k!=='audit';history.replaceState(null,'',guided?'#ai':mode?'#expert':'#audit');display();window.scrollTo(0,0);return
  }
  if(k==='resetML'){drop=exclude=challenge=false;threshold=.30;which=1;patient=0}
